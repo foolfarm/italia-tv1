@@ -1,4 +1,4 @@
-# Italia TV · Pilota 0.3.6
+# Italia TV · Pilota 0.3.7
 
 Prova tecnica gratuita per Fire TV con Fire OS basato su Android (API 22+). Vega OS non supporta questo APK. Nessun acquisto e nessun account. La demo dura 168 ore sul dispositivo ed è riattivabile. L’app richiede solo Internet.
 
@@ -24,4 +24,4 @@ La sorgente iniziale [Nanobuo](https://github.com/Nanobuo/iptv-italia) è estern
 Le richieste Internet arrivano ai fornitori di liste, guida e dirette. Sul dispositivo restano preferenze, URL, cache, ultimo canale e scadenza. Prima di passare la chiavetta a un’altra persona cancella solo i dati di Italia TV dalle impostazioni della Fire TV e rimuovi eventuali account personali. Non serve modificare Kodi. Versione sperimentale, da collaudare su hardware reale.
 
 SHA-256 del pacchetto
-ae8d6fdb6090a08c0fe6a03856e4f64aa0f41420521a83c7a61001bd8bd1f968  ItaliaTV.apk
+fb107838888c6b814b18000f81d0c8d2705eb8fb3465fb1969b41cbd3881f198  ItaliaTV.apk
