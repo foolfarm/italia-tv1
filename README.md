@@ -13,7 +13,7 @@ Prova tecnica gratuita per Fire TV con Fire OS basato su Android (API 22+). Vega
 
 - Su e giù cambiano canale. OK apre l’elenco, le frecce scorrono e OK conferma.
 - Nell’elenco usa destra per aggiungere o togliere una stella, sinistra per alternare preferiti e tutti. Lo zapping a schermo intero scorre tutti i canali.
-- Destra durante la visione mostra il programma. Play/Pausa riprova la diretta. Indietro chiude l’elenco oppure esce.
+- Destra durante la visione mostra il programma. Play/Pausa riprova la diretta. Indietro durante la visione torna all’elenco dei canali; dall’elenco iniziale, due Indietro di fila escono dall’app.
 - Riavvolgi (◀◀) apre il test video locale 00, senza audio. Se la pallina si muove il player decodifica il filmato di test. Non verifica la rete.
 - Menu (☰) → Nazionali ripristina la sorgente di prova. Salva ricarica l’indirizzo inserito.
 
