@@ -1,4 +1,4 @@
-# Installare Italia TV sulla Fire TV
+# Installare Holiway sulla Fire TV
 
 Cinque minuti, solo con il telecomando. Segui i passi nell'ordine.
 
@@ -13,7 +13,7 @@ Cinque minuti, solo con il telecomando. Segui i passi nell'ordine.
 - Entra in **Installa app sconosciute** e metti **Downloader** su **ATTIVO**.
 - *Non vedi «Opzioni sviluppatore»?* Vai su La mia Fire TV › **Informazioni**, fermati sulla prima riga (il nome della chiavetta) e premi **OK 7 volte**, finché compare «Ora sei uno sviluppatore». Premi Indietro: la voce adesso c'è.
 
-## 3. Scarica Italia TV
+## 3. Scarica Holiway
 
 - Apri **Downloader**. Se chiede il permesso di accedere ai file, scegli **Consenti**.
 - Nella casella scrivi **`is.gd/ittvapp`** e premi **Go**.
@@ -23,11 +23,11 @@ Cinque minuti, solo con il telecomando. Segui i passi nell'ordine.
 
 - Rai, Mediaset e altri canali si vedono solo da connessioni italiane.
 - Sulla Fire TV installa una VPN con server in Italia (per esempio Proton VPN, NordVPN, Surfshark, ExpressVPN), collegati all'**Italia** e tieni **disattivato lo «split tunneling»**.
-- La VPN è un servizio a parte, con il suo abbonamento: Italia TV non la include.
+- La VPN è un servizio a parte, con il suo abbonamento: Holiway non la include.
 
 ## 5. Guarda
 
-- Apri **Italia TV** e premi **OK**: parte una breve guida, poi l'elenco dei canali.
+- Apri **Holiway** e premi **OK**: parte una breve guida, poi l'elenco dei canali.
 - Il tasto **☰** del telecomando apre menu, aiuto e prezzi.
 
 ## Se qualcosa non va
