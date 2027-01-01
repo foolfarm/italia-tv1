@@ -4,6 +4,8 @@ Prova tecnica gratuita per Fire TV con Fire OS basato su Android (API 22+). Vega
 
 ## Installazione
 
+**Guida passo passo, da seguire sul telefono: [INSTALLA.md](INSTALLA.md).** Indirizzo breve da scrivere in Downloader: `is.gd/ittvapp`.
+
 1. Apri Downloader sulla Fire Stick e inserisci il link diretto al file: `https://github.com/foolfarm/italia-tv1/raw/main/ItaliaTV.apk`. Evita la pagina HTML del progetto.
 2. Se richiesto, autorizza temporaneamente Downloader in Impostazioni → La mia Fire TV → Opzioni sviluppatore → Installa app sconosciute. Conferma Installa, poi Apri. Revoca il permesso dopo l’installazione.
 3. Premi OK per attivare la prova. Per usare una lista personale prima dell’attivazione premi Menu e inserisci un URL M3U pubblico HTTPS. Non inserire password o token.
