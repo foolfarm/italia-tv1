@@ -1,2 +1,18 @@
-# Contenuti letti dalla app: versione pubblicata, VPN consigliata, schede del posto
-versione	12	0.4.0
+# Contenuti letti dalla app: versione pubblicata, VPN consigliata, località e schede
+versione	13	0.5.0
+posto	Gran Canaria
+luogo	Mare	Playa de Amadores	Baia riparata tra Puerto Rico e Mogán: sabbia chiara, acqua calma, adatta anche ai bambini. Lungomare pedonale fino a Puerto Rico, da fare a piedi al tramonto.	https://www.grancanaria.com/turismo/it/
+luogo	Mare	Dune di Maspalomas	Un piccolo deserto in riva all'oceano, accanto al faro. È una riserva naturale: resta sui sentieri segnalati. Il momento migliore è la mattina presto o il tramonto.	https://www.grancanaria.com/turismo/it/
+luogo	Mare	Puerto de Mogán	Il porticciolo con i canali, i ponticelli e le case fiorite. Spiaggia riparata e ristoranti di pesce sul molo. Il mercato settimanale di solito è il venerdì: chiedi conferma sul posto.	https://www.grancanaria.com/turismo/it/
+luogo	Mare	Las Canteras, Las Palmas	La grande spiaggia della capitale, protetta da una barriera naturale di roccia che calma le onde. Lungomare con bar e ristoranti: ideale abbinata a una visita alla città.	https://www.grancanaria.com/turismo/it/
+luogo	Isola	Roque Nublo	Il monolite simbolo dell'isola. Dal parcheggio de La Goleta un sentiero di circa un chilometro e mezzo porta alla base. In quota fa fresco anche d'estate: porta una giacca e scarpe chiuse.	https://www.grancanaria.com/turismo/it/
+luogo	Isola	Tejeda e Artenara	I paesi di montagna nel cuore dell'isola, con vista sulla caldera. A Tejeda si assaggiano i dolci di mandorla. Strade panoramiche ma con molte curve: calcola tempi larghi.	https://www.grancanaria.com/turismo/it/
+luogo	Isola	Barranco de Guayadeque	Una gola verde con case, cappelle e ristoranti scavati nella roccia. Si sale in auto fino in fondo alla valle; c'è anche un centro visitatori all'ingresso.	https://www.grancanaria.com/turismo/it/
+luogo	Isola	Teror	Balconi di legno intagliato e la basilica della Virgen del Pino, patrona dell'isola. La domenica c'è il mercato, con i prodotti tipici della zona.	https://www.grancanaria.com/turismo/it/
+luogo	Isola	Vegueta, Las Palmas	Il quartiere storico della capitale: la cattedrale di Santa Ana, la Casa de Colón e le vie acciottolate. Si gira a piedi in mezza giornata.	https://www.grancanaria.com/turismo/it/
+luogo	Isola	Agaete e Puerto de las Nieves	Il nord-ovest dell'isola: piscine naturali nella roccia, paese bianco e pesce fresco sul porto. Da qui parte il traghetto per Tenerife.	https://www.grancanaria.com/turismo/it/
+luogo	Sapori	Cosa assaggiare	Papas arrugadas con mojo rosso e verde, gofio, formaggi dell'isola come il queso de flor, pesce alla griglia e, a fine pasto, ron miel. Nei bar chiedi un «barraquito», il caffè a strati delle Canarie.	https://www.grancanaria.com/turismo/it/gastronomia/
+luogo	Utile	Emergenze e farmacie	Il 112 è il numero unico gratuito per ogni emergenza. Le farmacie hanno la croce verde; quella di turno si chiama «farmacia de guardia» e l'indirizzo è esposto sulla porta di ogni farmacia.	
+luogo	Utile	Autobus dell'isola	Gli autobus interurbani si chiamano «guaguas» e sono celesti: collegano il sud con Las Palmas e l'aeroporto. Orari e linee sul sito della compagnia Global.	https://guaguasglobal.com/
+luogo	Utile	Aeroporto di Gran Canaria	Sigla LPA, sulla costa est. Dal sud-ovest dell'isola calcola circa 40 minuti in auto senza traffico. Voli e servizi sul sito del gestore.	https://www.aena.es/es/gran-canaria.html
+luogo	Utile	Orari e abitudini	Alle Canarie l'orologio è un'ora indietro rispetto all'Italia. Si pranza dalle 13.30 e si cena dalle 20 in poi. Molti negozi fuori dalle zone turistiche chiudono nel primo pomeriggio.	
