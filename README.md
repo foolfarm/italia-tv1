@@ -1,4 +1,4 @@
-# Holiway · Pilota 0.9.0
+# Holiway · Pilota 0.10.0
 
 Holiway (prima "Holiway") è un'app gratuita per Fire TV con Fire OS basato su Android (API 22+): TV e radio italiane, guida iniziale e una sezione con cosa fare e dove andare nella località in cui ti trovi. Vega OS non supporta questo APK. Nessun acquisto, nessun account e nessun pagamento dentro l'app. L'app richiede solo Internet.
 
@@ -26,4 +26,4 @@ La sorgente iniziale [Nanobuo](https://github.com/Nanobuo/iptv-italia) è estern
 Le richieste Internet arrivano ai fornitori di liste, guida e dirette. Sul dispositivo restano preferenze, URL, cache, ultimo canale e scadenza. Prima di passare la chiavetta a un’altra persona cancella solo i dati di Holiway dalle impostazioni della Fire TV e rimuovi eventuali account personali. Non serve modificare Kodi. Versione sperimentale, da collaudare su hardware reale.
 
 SHA-256 del pacchetto
-f8d5b0ccd9316f15bda582b87a7a23d534f7fef5afc2f1fa24683682e6e544cd  ItaliaTV.apk
+4f292af867219813352baeee9c9133d435dc3032143a06fa4497603484408981  ItaliaTV.apk
